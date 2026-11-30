@@ -1,0 +1,6 @@
+{
+  "id": "chatterbox",
+  "name": "Chatterbox",
+  "summary": "Built by ResembleAI, Chatterbox is a text-to-speech model that generates natural, conversational speech and can support voice cloning across languages. It exists to turn text into speech, with multilingual versions designed to provide more stable, expressive results across languages.",
+  "summary_source": "ai"
+}

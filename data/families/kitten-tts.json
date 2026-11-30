@@ -1,0 +1,6 @@
+{
+  "id": "kitten-tts",
+  "name": "Kitten TTS",
+  "summary": "KittenML built Kitten TTS, a text-to-speech model that turns written text into spoken audio. The supplied text describes its language and voice support but does not explain why it was created.",
+  "summary_source": "ai"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "florence-2",
+  "name": "Florence-2",
+  "summary": "Microsoft built Florence-2, a vision model that uses text prompts to perform tasks such as image captioning, object detection, and segmentation. It provides one model for a variety of vision and vision-language tasks.",
+  "summary_source": "ai"
+}

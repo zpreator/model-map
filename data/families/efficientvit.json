@@ -1,0 +1,6 @@
+{
+  "id": "efficientvit",
+  "name": "EfficientViT",
+  "summary": "EfficientViT is an image-classification model provided by timm. It classifies images and can extract features and embeddings; the supplied text does not say what problem it was created to solve.",
+  "summary_source": "ai"
+}
