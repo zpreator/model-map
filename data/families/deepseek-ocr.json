@@ -1,0 +1,6 @@
+{
+  "id": "deepseek-ocr",
+  "name": "DeepSeek-OCR",
+  "summary": "DeepSeek-OCR, developed by deepseek-ai, converts images into text. It explores visual-text compression, though the text does not specify the problem it is intended to solve.",
+  "summary_source": "ai"
+}

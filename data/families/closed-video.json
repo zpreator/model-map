@@ -1,0 +1,6 @@
+{
+  "id": "closed-video",
+  "name": "Closed video models",
+  "summary": "Google built the models described here, which generate and edit videos from text or images. They are intended for creating video clips.",
+  "summary_source": "ai"
+}

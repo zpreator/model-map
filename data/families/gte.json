@@ -1,0 +1,6 @@
+{
+  "id": "gte",
+  "name": "GTE",
+  "summary": "GTE, listed as developed by thenlper, creates text embeddings for sentence similarity and related tasks. It was trained on relevance pairs to support uses such as information retrieval and text reranking.",
+  "summary_source": "ai"
+}

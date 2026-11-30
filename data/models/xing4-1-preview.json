@@ -1,0 +1,38 @@
+{
+  "id": "xing4-1-preview",
+  "name": "Xing4.1-Preview",
+  "family": "open-llm",
+  "developer": "XingChen-AGI",
+  "summary": "XingChen-AGI developed Xing4.1-Preview, a text-generation model for coding and complex agent tasks. It is designed to support long-context interactions and workflows that require extended reasoning.",
+  "summary_source": "ai",
+  "card_hash": "53918533cc5b",
+  "cells": [
+    {
+      "input": "text",
+      "output": "text"
+    }
+  ],
+  "hf_task": "text-generation",
+  "tiers": [
+    "datacenter"
+  ],
+  "license": "apache-2.0",
+  "open_weights": true,
+  "hf_repo": "XingChen-AGI/Xing4.1-Preview",
+  "links": [
+    {
+      "label": "XingChen-AGI/Xing4.1-Preview on Hugging Face",
+      "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview"
+    }
+  ],
+  "feeds_into": [],
+  "verified": false,
+  "notes": "Auto-proposed by the weekly discovery job; unreviewed. Tier estimated from 573.2 GB of weight files (largest checkpoint if several).",
+  "source": "auto",
+  "metrics": {
+    "downloads_30d": 11768,
+    "likes": 1063,
+    "created_at": "2026-11-25T00:56:09.000Z",
+    "fetched_at": "2026-11-30T22:12:13.662Z"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "id": "pp-doclayout",
+  "name": "PP-DocLayout",
+  "summary": "Built by PaddlePaddle, PP-DocLayout segments document images and predicts layout element boxes and reading order. It is designed to analyze skewed or curved documents for document parsing.",
+  "summary_source": "ai"
+}

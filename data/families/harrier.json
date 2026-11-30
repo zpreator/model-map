@@ -1,0 +1,6 @@
+{
+  "id": "harrier",
+  "name": "Harrier",
+  "summary": "Microsoft built Harrier, a multilingual text embedding model that turns text into numerical representations for tasks such as retrieval, clustering, and similarity matching. It is designed to support these tasks across many languages.",
+  "summary_source": "ai"
+}

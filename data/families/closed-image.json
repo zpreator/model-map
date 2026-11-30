@@ -1,0 +1,6 @@
+{
+  "id": "closed-image",
+  "name": "Closed image models",
+  "summary": "This family includes hosted image models built by Google and OpenAI that generate or edit images from text. They support image creation and editing, including product recontextualization.",
+  "summary_source": "ai"
+}

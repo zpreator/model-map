@@ -1,0 +1,45 @@
+{
+  "id": "gemini-4-neon",
+  "name": "Gemini 4 Neon",
+  "family": "closed-llm",
+  "developer": "Google",
+  "summary": "Google built Gemini 4 Neon as a hosted language model for coding and agentic work, including repository and terminal tasks. Its large context window supports working with extensive inputs.",
+  "summary_source": "ai",
+  "card_hash": "24b46952fe22",
+  "cells": [
+    {
+      "input": "audio",
+      "output": "text"
+    },
+    {
+      "input": "image",
+      "output": "text"
+    },
+    {
+      "input": "text",
+      "output": "text"
+    },
+    {
+      "input": "video",
+      "output": "text"
+    }
+  ],
+  "hf_task": null,
+  "tiers": [
+    "api"
+  ],
+  "license": null,
+  "open_weights": false,
+  "hf_repo": null,
+  "links": [
+    {
+      "label": "OpenRouter model page",
+      "url": "https://openrouter.ai/google/gemini-4-neon"
+    }
+  ],
+  "feeds_into": [],
+  "verified": false,
+  "notes": "Auto-proposed by the weekly discovery job from OpenRouter's catalogue; unreviewed. Proprietary: license unknown, weights not public.",
+  "source": "auto",
+  "metrics": null
+}

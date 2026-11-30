@@ -1,0 +1,42 @@
+{
+  "id": "hy4-flash",
+  "name": "Hy4-flash",
+  "family": "open-llm",
+  "developer": "tencent",
+  "summary": "Tencent built Hy4-flash, a 220.3B-parameter model that takes text and images as input and generates text. It exists as a cost-efficient Hy model that supports long-context tasks.",
+  "summary_source": "ai",
+  "card_hash": "c593856bd6c0",
+  "cells": [
+    {
+      "input": "text",
+      "output": "text"
+    },
+    {
+      "input": "image",
+      "output": "text"
+    }
+  ],
+  "hf_task": "image-text-to-text",
+  "tiers": [
+    "datacenter"
+  ],
+  "license": null,
+  "open_weights": true,
+  "hf_repo": "tencent/Hy4-flash",
+  "links": [
+    {
+      "label": "tencent/Hy4-flash on Hugging Face",
+      "url": "https://huggingface.co/tencent/Hy4-flash"
+    }
+  ],
+  "feeds_into": [],
+  "verified": false,
+  "notes": "Auto-proposed by the weekly discovery job; unreviewed. Tier estimated from 440.5 GB of weight files (largest checkpoint if several).",
+  "source": "auto",
+  "metrics": {
+    "downloads_30d": 15579,
+    "likes": 844,
+    "created_at": "2026-11-17T03:44:46.000Z",
+    "fetched_at": "2026-11-30T22:12:13.662Z"
+  }
+}
