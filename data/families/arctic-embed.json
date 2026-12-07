@@ -1,0 +1,6 @@
+{
+  "id": "arctic-embed",
+  "name": "Arctic Embed",
+  "summary": "Snowflake built Arctic Embed, a model for finding sentences with similar meanings. It supports multilingual search and retrieval while aiming to keep English performance and inference efficient.",
+  "summary_source": "ai"
+}

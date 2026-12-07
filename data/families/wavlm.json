@@ -1,0 +1,6 @@
+{
+  "id": "wavlm",
+  "name": "WavLM",
+  "summary": "Microsoft built WavLM, a model pretrained on speech audio to extract features that capture spoken content and speaker identity. It was created to support a range of speech-processing tasks.",
+  "summary_source": "ai"
+}

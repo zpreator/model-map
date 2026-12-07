@@ -1,0 +1,6 @@
+{
+  "id": "paddleocr-vl",
+  "name": "PaddleOCR-VL",
+  "summary": "PaddlePaddle built PaddleOCR-VL to read and parse documents from images, including their text and layout. It is designed to address errors on photographed or distorted pages and uncommon content such as rare characters, complex tables, and formulas.",
+  "summary_source": "ai"
+}

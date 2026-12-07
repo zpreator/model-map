@@ -1,0 +1,38 @@
+{
+  "id": "gte-small",
+  "name": "gte-small",
+  "family": "gte",
+  "developer": "thenlper",
+  "summary": "Built by Alibaba DAMO Academy, gte-small creates text embeddings for tasks such as sentence similarity and information retrieval. It is intended to help compare the meaning or relevance of English text.",
+  "summary_source": "ai",
+  "card_hash": "254bf29873e4",
+  "cells": [
+    {
+      "input": "text",
+      "output": "embedding"
+    }
+  ],
+  "hf_task": "sentence-similarity",
+  "tiers": [
+    "cpu_edge"
+  ],
+  "license": "mit",
+  "open_weights": true,
+  "hf_repo": "thenlper/gte-small",
+  "links": [
+    {
+      "label": "thenlper/gte-small on Hugging Face",
+      "url": "https://huggingface.co/thenlper/gte-small"
+    }
+  ],
+  "feeds_into": [],
+  "verified": false,
+  "notes": "Auto-proposed by the weekly discovery job; unreviewed. Tier estimated from 67 MB of weight files (largest checkpoint if several).",
+  "source": "auto",
+  "metrics": {
+    "downloads_30d": 4043171,
+    "likes": 195,
+    "created_at": "2023-07-27T10:14:55.000Z",
+    "fetched_at": "2026-12-07T22:39:01.693Z"
+  }
+}

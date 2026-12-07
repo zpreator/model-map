@@ -1,0 +1,6 @@
+{
+  "id": "minimax-h3",
+  "name": "MiniMax H3",
+  "summary": "Alibaba PAI built MiniMax H3 for text-to-video generation. The supplied text describes a control version for video-to-video generation and inpainting, but does not explain the broader problem it solves.",
+  "summary_source": "ai"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "wilddet3d",
+  "name": "WildDet3D",
+  "family": "wilddet3d",
+  "developer": "allenai",
+  "summary": "WildDet3D was built by Allen Institute for AI and collaborators. It detects and locates objects in 3D from a single image, using text, box, or point prompts, for detection in diverse real-world scenes.",
+  "summary_source": "ai",
+  "card_hash": "723aaffaa5a4",
+  "cells": [
+    {
+      "input": "image",
+      "output": "boxes_masks"
+    }
+  ],
+  "hf_task": "object-detection",
+  "tiers": [
+    "gpu_8gb"
+  ],
+  "license": null,
+  "open_weights": true,
+  "hf_repo": "allenai/WildDet3D",
+  "links": [
+    {
+      "label": "allenai/WildDet3D on Hugging Face",
+      "url": "https://huggingface.co/allenai/WildDet3D"
+    }
+  ],
+  "feeds_into": [],
+  "verified": false,
+  "notes": "Auto-proposed by the weekly discovery job; unreviewed. Tier estimated from 4.7 GB of weight files (largest checkpoint if several).",
+  "source": "auto",
+  "metrics": {
+    "downloads_30d": 14398,
+    "likes": 45,
+    "created_at": "2026-04-04T01:50:53.000Z",
+    "fetched_at": "2026-12-07T22:39:01.693Z"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "unlimited-svg",
+  "name": "Unlimited-SVG",
+  "family": "unlimited-svg",
+  "developer": "baidu",
+  "summary": "Built by Baidu, Unlimited-SVG converts images into structured, editable SVG drawings. It aims to make complex, long SVG conversions practical on a compact model.",
+  "summary_source": "ai",
+  "card_hash": "155550a5e0c6",
+  "cells": [
+    {
+      "input": "image",
+      "output": "text"
+    }
+  ],
+  "hf_task": "image-text-to-text",
+  "tiers": [
+    "gpu_24gb"
+  ],
+  "license": "mit",
+  "open_weights": true,
+  "hf_repo": "baidu/Unlimited-SVG",
+  "links": [
+    {
+      "label": "baidu/Unlimited-SVG on Hugging Face",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG"
+    }
+  ],
+  "feeds_into": [],
+  "verified": false,
+  "notes": "Auto-proposed by the weekly discovery job; unreviewed. Tier estimated from 6.7 GB of weight files (largest checkpoint if several).",
+  "source": "auto",
+  "metrics": {
+    "downloads_30d": 28491,
+    "likes": 2705,
+    "created_at": "2026-11-25T03:40:42.000Z",
+    "fetched_at": "2026-12-07T22:39:01.693Z"
+  }
+}

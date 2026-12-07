@@ -1,0 +1,37 @@
+{
+  "id": "gpt-6-2-sol",
+  "name": "GPT-6.2 Sol",
+  "family": "closed-llm",
+  "developer": "OpenAI",
+  "summary": "OpenAI built GPT-6.2 Sol, a hosted language model designed for everyday work.",
+  "summary_source": "ai",
+  "card_hash": "491d27bf443b",
+  "cells": [
+    {
+      "input": "image",
+      "output": "text"
+    },
+    {
+      "input": "text",
+      "output": "text"
+    }
+  ],
+  "hf_task": null,
+  "tiers": [
+    "api"
+  ],
+  "license": null,
+  "open_weights": false,
+  "hf_repo": null,
+  "links": [
+    {
+      "label": "OpenRouter model page",
+      "url": "https://openrouter.ai/openai/gpt-6.2-sol"
+    }
+  ],
+  "feeds_into": [],
+  "verified": false,
+  "notes": "Auto-proposed by the weekly discovery job from OpenRouter's catalogue; unreviewed. Proprietary: license unknown, weights not public.",
+  "source": "auto",
+  "metrics": null
+}

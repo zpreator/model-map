@@ -1,0 +1,6 @@
+{
+  "id": "supertonic",
+  "name": "Supertonic",
+  "summary": "Supertone built Supertonic, a text-to-speech system that generates speech locally on a device. It exists to provide speech synthesis without requiring a cloud call.",
+  "summary_source": "ai"
+}

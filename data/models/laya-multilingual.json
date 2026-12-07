@@ -1,0 +1,50 @@
+{
+  "id": "laya-multilingual",
+  "name": "laya-multilingual",
+  "family": "laya",
+  "developer": "convaiinnovations",
+  "summary": "Built by convaiinnovations, laya-multilingual is a 322M-parameter model for classifying text in languages other than English. It returns typed answers with probabilities, aiming to handle decisions without generating text.",
+  "summary_source": "ai",
+  "card_hash": "fadddd8fcd24",
+  "cells": [
+    {
+      "input": "text",
+      "output": "label"
+    },
+    {
+      "input": "image",
+      "output": "label"
+    },
+    {
+      "input": "audio",
+      "output": "label"
+    },
+    {
+      "input": "video",
+      "output": "label"
+    }
+  ],
+  "hf_task": "text-classification",
+  "tiers": [
+    "cpu_edge"
+  ],
+  "license": "apache-2.0",
+  "open_weights": true,
+  "hf_repo": "convaiinnovations/laya-multilingual",
+  "links": [
+    {
+      "label": "convaiinnovations/laya-multilingual on Hugging Face",
+      "url": "https://huggingface.co/convaiinnovations/laya-multilingual"
+    }
+  ],
+  "feeds_into": [],
+  "verified": false,
+  "notes": "Auto-proposed by the weekly discovery job; unreviewed. Tier estimated from 644 MB of weight files (largest checkpoint if several).",
+  "source": "auto",
+  "metrics": {
+    "downloads_30d": 10637,
+    "likes": 427,
+    "created_at": "2026-09-19T03:23:34.000Z",
+    "fetched_at": "2026-12-07T22:39:01.693Z"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "id": "closed-image",
+  "name": "Closed image models",
+  "summary": "Google and OpenAI built these hosted image models to generate and edit images, including from text prompts. They support uses such as fast visual exploration and product recontextualization.",
+  "summary_source": "ai"
+}

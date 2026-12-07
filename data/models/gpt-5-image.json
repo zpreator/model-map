@@ -1,0 +1,37 @@
+{
+  "id": "gpt-5-image",
+  "name": "GPT-5 Image",
+  "family": "closed-image",
+  "developer": "OpenAI",
+  "summary": "Built by OpenAI, GPT-5 Image is a hosted model for generating images. The supplied text does not explain what problem it solves or why it was created.",
+  "summary_source": "ai",
+  "card_hash": "0ffb7559ad38",
+  "cells": [
+    {
+      "input": "image",
+      "output": "image"
+    },
+    {
+      "input": "text",
+      "output": "image"
+    }
+  ],
+  "hf_task": null,
+  "tiers": [
+    "api"
+  ],
+  "license": null,
+  "open_weights": false,
+  "hf_repo": null,
+  "links": [
+    {
+      "label": "OpenRouter model page",
+      "url": "https://openrouter.ai/openai/gpt-5-image"
+    }
+  ],
+  "feeds_into": [],
+  "verified": false,
+  "notes": "Auto-proposed by the weekly discovery job from OpenRouter's catalogue; unreviewed. Hosted image generator: proprietary, weights not public, license unknown.",
+  "source": "auto",
+  "metrics": null
+}
