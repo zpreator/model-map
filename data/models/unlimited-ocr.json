@@ -1,0 +1,42 @@
+{
+  "id": "unlimited-ocr",
+  "name": "Unlimited-OCR",
+  "family": "open-llm",
+  "developer": "baidu",
+  "summary": "Baidu built Unlimited-OCR to turn image text into text. It aims to advance OCR, or reading text from images, beyond Deepseek-OCR.",
+  "summary_source": "ai",
+  "card_hash": "37200dd83cad",
+  "cells": [
+    {
+      "input": "image",
+      "output": "text"
+    },
+    {
+      "input": "text",
+      "output": "text"
+    }
+  ],
+  "hf_task": "image-text-to-text",
+  "tiers": [
+    "gpu_24gb"
+  ],
+  "license": "mit",
+  "open_weights": true,
+  "hf_repo": "baidu/Unlimited-OCR",
+  "links": [
+    {
+      "label": "baidu/Unlimited-OCR on Hugging Face",
+      "url": "https://huggingface.co/baidu/Unlimited-OCR"
+    }
+  ],
+  "feeds_into": [],
+  "verified": false,
+  "notes": "Auto-proposed by the weekly discovery job; unreviewed. Tier estimated from 13.3 GB of weight files (largest checkpoint if several).",
+  "source": "auto",
+  "metrics": {
+    "downloads_30d": 4613337,
+    "likes": 4954,
+    "created_at": "2026-06-19T09:40:33.000Z",
+    "fetched_at": "2026-12-07T22:39:01.693Z"
+  }
+}

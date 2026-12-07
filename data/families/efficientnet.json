@@ -1,0 +1,6 @@
+{
+  "id": "efficientnet",
+  "name": "EfficientNet",
+  "summary": "Built by timm, EfficientNet is an image-classification model. It exists to classify images; the supplied text does not state a more specific problem it solves.",
+  "summary_source": "ai"
+}

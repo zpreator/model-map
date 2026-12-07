@@ -1,0 +1,6 @@
+{
+  "id": "gte",
+  "name": "GTE",
+  "summary": "GTE was developed by Alibaba DAMO Academy. It creates text embeddings for tasks such as sentence similarity and information retrieval, using training on relevance text pairs to support a range of text applications.",
+  "summary_source": "ai"
+}

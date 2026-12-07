@@ -1,0 +1,38 @@
+{
+  "id": "fun-cosyvoice3-0-5b-2512",
+  "name": "Fun-CosyVoice3-0.5B-2512",
+  "family": "cosyvoice",
+  "developer": "FunAudioLLM",
+  "summary": "FunAudioLLM built Fun-CosyVoice3-0.5B-2512, a text-to-speech model that generates multilingual speech from text. It is designed for natural, consistent speech synthesis, including zero-shot voice cloning.",
+  "summary_source": "ai",
+  "card_hash": "35ad16961d59",
+  "cells": [
+    {
+      "input": "text",
+      "output": "audio"
+    }
+  ],
+  "hf_task": "text-to-speech",
+  "tiers": [
+    "cpu_edge"
+  ],
+  "license": "apache-2.0",
+  "open_weights": true,
+  "hf_repo": "FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
+  "links": [
+    {
+      "label": "FunAudioLLM/Fun-CosyVoice3-0.5B-2512 on Hugging Face",
+      "url": "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+    }
+  ],
+  "feeds_into": [],
+  "verified": false,
+  "notes": "Auto-proposed by the weekly discovery job; unreviewed. Tier estimated from 2.0 GB of weight files (largest checkpoint if several).",
+  "source": "auto",
+  "metrics": {
+    "downloads_30d": 114978,
+    "likes": 699,
+    "created_at": "2025-12-11T04:00:59.000Z",
+    "fetched_at": "2026-12-07T22:39:01.693Z"
+  }
+}

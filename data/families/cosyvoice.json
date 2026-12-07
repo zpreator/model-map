@@ -1,0 +1,6 @@
+{
+  "id": "cosyvoice",
+  "name": "CosyVoice",
+  "summary": "Built by FunAudioLLM, CosyVoice converts text into speech and supports multilingual synthesis and voice cloning. It exists to generate natural-sounding speech from text with control over pronunciation, language, and speaking style.",
+  "summary_source": "ai"
+}

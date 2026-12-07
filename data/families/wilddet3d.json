@@ -1,0 +1,6 @@
+{
+  "id": "wilddet3d",
+  "name": "WildDet3D",
+  "summary": "Built by the Allen Institute for AI and collaborators, WildDet3D detects and locates objects in 3D from a single image using text, box, or point prompts. It is designed for open-vocabulary detection in diverse real-world scenes.",
+  "summary_source": "ai"
+}
