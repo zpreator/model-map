@@ -1,0 +1,42 @@
+{
+  "id": "qwen4-35b-a3b",
+  "name": "Qwen4-35B-A3B",
+  "family": "open-llm",
+  "developer": "Qwen",
+  "summary": "Qwen built Qwen4-35B-A3B, an image-and-text-to-text model designed for efficient inference. Its hybrid attention architecture aims to make processing long sequences more efficient.",
+  "summary_source": "ai",
+  "card_hash": "aa910b51d7ef",
+  "cells": [
+    {
+      "input": "image",
+      "output": "text"
+    },
+    {
+      "input": "text",
+      "output": "text"
+    }
+  ],
+  "hf_task": "image-text-to-text",
+  "tiers": [
+    "datacenter"
+  ],
+  "license": "apache-2.0",
+  "open_weights": true,
+  "hf_repo": "Qwen/Qwen4-35B-A3B",
+  "links": [
+    {
+      "label": "Qwen/Qwen4-35B-A3B on Hugging Face",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    }
+  ],
+  "feeds_into": [],
+  "verified": false,
+  "notes": "Auto-proposed by the weekly discovery job; unreviewed. Tier estimated from 113.6 GB of weight files (largest checkpoint if several).",
+  "source": "auto",
+  "metrics": {
+    "downloads_30d": 313071,
+    "likes": 9676,
+    "created_at": "2026-12-03T02:45:46.000Z",
+    "fetched_at": "2026-12-15T06:21:59.932Z"
+  }
+}

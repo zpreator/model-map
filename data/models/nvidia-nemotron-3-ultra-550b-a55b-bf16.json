@@ -1,0 +1,38 @@
+{
+  "id": "nvidia-nemotron-3-ultra-550b-a55b-bf16",
+  "name": "NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+  "family": "open-llm",
+  "developer": "nvidia",
+  "summary": "NVIDIA built Nemotron-3 Ultra, a 560.5B-parameter text-generation model for conversation, reasoning, and multi-step tasks. It is designed to support demanding work such as analyzing long contexts and reasoning about code, math, and science.",
+  "summary_source": "ai",
+  "card_hash": "6d93c0ea21b8",
+  "cells": [
+    {
+      "input": "text",
+      "output": "text"
+    }
+  ],
+  "hf_task": "text-generation",
+  "tiers": [
+    "datacenter"
+  ],
+  "license": null,
+  "open_weights": true,
+  "hf_repo": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+  "links": [
+    {
+      "label": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16 on Hugging Face",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16"
+    }
+  ],
+  "feeds_into": [],
+  "verified": false,
+  "notes": "Auto-proposed by the weekly discovery job; unreviewed. Tier estimated from 1121.1 GB of weight files (largest checkpoint if several).",
+  "source": "auto",
+  "metrics": {
+    "downloads_30d": 371266,
+    "likes": 430,
+    "created_at": "2026-06-03T14:50:04.000Z",
+    "fetched_at": "2026-12-15T06:21:59.932Z"
+  }
+}

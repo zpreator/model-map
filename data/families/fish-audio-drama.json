@@ -1,0 +1,6 @@
+{
+  "id": "fish-audio-drama",
+  "name": "Fish Audio Drama",
+  "summary": "Built by fishaudio, Fish Audio Drama is a text-to-speech model that generates speech for multi-character scenes and long-form content. It supports multiple speakers and voice cloning, addressing the needs of content that requires varied voices or extended narration.",
+  "summary_source": "ai"
+}

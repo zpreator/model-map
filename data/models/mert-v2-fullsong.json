@@ -3,9 +3,9 @@
   "name": "MERT-v2-FullSong",
   "family": "mert",
   "developer": "m-a-p",
-  "summary": "Built by m-a-p, MERT-v2-FullSong extracts general-purpose music features from complete songs lasting 30–360 seconds. It provides frame- or recording-level representations using full-song context.",
+  "summary": "Built by m-a-p, MERT-v2-FullSong extracts general-purpose music representations from complete songs lasting 30–360 seconds. It provides frame- or recording-level features for analyzing music.",
   "summary_source": "ai",
-  "card_hash": "f533e1731793",
+  "card_hash": "ced09822176d",
   "cells": [
     {
       "input": "audio",
@@ -30,9 +30,9 @@
   "notes": "Auto-proposed by the weekly discovery job; unreviewed. Tier estimated from 2.5 GB of weight files (largest checkpoint if several).",
   "source": "auto",
   "metrics": {
-    "downloads_30d": 20644,
-    "likes": 49,
-    "fetched_at": "2026-10-11T05:48:06.034Z",
-    "created_at": "2026-09-09T18:28:28.000Z"
+    "downloads_30d": 14506,
+    "likes": 101,
+    "created_at": "2026-09-09T18:28:28.000Z",
+    "fetched_at": "2026-12-15T06:21:59.932Z"
   }
 }

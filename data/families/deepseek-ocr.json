@@ -1,0 +1,6 @@
+{
+  "id": "deepseek-ocr",
+  "name": "DeepSeek-OCR",
+  "summary": "DeepSeek-OCR was built by deepseek-ai. It converts images to text, exploring visual-text compression; the text does not specify a particular problem it solves.",
+  "summary_source": "ai"
+}
