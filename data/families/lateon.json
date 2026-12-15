@@ -1,0 +1,6 @@
+{
+  "id": "lateon",
+  "name": "LateOn",
+  "summary": "LightOn built LateOn, a ColBERT retrieval model that finds relevant documents for a query. It exists as an openly released alternative to closed retrieval models that hinder reproducibility and research.",
+  "summary_source": "ai"
+}

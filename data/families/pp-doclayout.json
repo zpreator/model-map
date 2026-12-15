@@ -1,0 +1,6 @@
+{
+  "id": "pp-doclayout",
+  "name": "PP-DocLayout",
+  "summary": "Developed by PaddlePaddle, PP-DocLayout analyzes document images by locating layout elements and determining their reading order. It is designed to handle skewed and curved documents, where standard bounding boxes may not describe the layout well.",
+  "summary_source": "ai"
+}

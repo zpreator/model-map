@@ -647,5 +647,438 @@
     "reason": "Top closed model by usage.",
     "decided": "2026-10-11",
     "status": "proposed"
+  },
+  "microsoft/Florence-2-base": {
+    "action": "propose_family",
+    "family": "florence-2",
+    "reason": "Florence-2 is a notable prompt-driven vision foundation model that handles image captioning, object detection, and segmentation, a distinct lineage not represented by the existing families. Its image inputs produce text and structured localization or segmentation outputs.",
+    "confidence": "high",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "Qwen/Qwen4-35B-A3B": {
+    "action": "assign",
+    "family": "open-llm",
+    "reason": "Qwen4 is a new generation of open-weights general-purpose language model, distinct from the Qwen3.8 entries. The image-text-to-text task indicates it accepts images and text and produces text.",
+    "confidence": "high",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "Alibaba-NLP/gte-multilingual-base": {
+    "action": "propose_family",
+    "family": "gte",
+    "reason": "GTE multilingual base is a multilingual text-embedding model for retrieval and general text representation. It represents a distinct, widely used lineage rather than a size or packaging variant of an existing family.",
+    "confidence": "high",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "CohereLabs/cohere-transcribe-2.0": {
+    "action": "assign",
+    "family": "cohere-transcribe",
+    "reason": "Cohere Transcribe 2.0 is explicitly a successor to the existing Cohere Transcribe model, with added word-level timestamps, language detection, and forced alignment. These are material capability additions, so it merits a new entry in the same family.",
+    "confidence": "high",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "Snowflake/snowflake-arctic-embed-l-v2.0": {
+    "action": "propose_family",
+    "family": "arctic-embed",
+    "reason": "Snowflake Arctic Embed is a distinct, notable text-embedding lineage focused on multilingual retrieval and efficient embeddings. It produces text vectors for search and similarity tasks.",
+    "confidence": "high",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "baidu/Unlimited-SVG": {
+    "action": "propose_family",
+    "family": "unlimited-svg",
+    "reason": "Unlimited-SVG is a distinct multimodal model lineage that takes an image and generates structured, editable SVG markup as text. Its image-to-SVG capability is materially different from the existing general-purpose open-LLM entries.",
+    "confidence": "high",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "openai/whisper-small": {
+    "action": "ignore",
+    "reason": "Whisper-small is a size variant of the Whisper family, which is already represented by Whisper large-v3. The map keeps one entry per generation rather than separate entries for each checkpoint size.",
+    "confidence": "high",
+    "decided": "2026-12-15"
+  },
+  "moonshotai/Kimi-K3.1-Pro": {
+    "action": "ignore",
+    "reason": "Kimi K3.1 Pro is a new release in the existing Kimi open-LLM lineage, but the map already has Kimi-K3; this is another generation member rather than a distinct family, and the supplied excerpt does not establish a materially new input/output type.",
+    "confidence": "medium",
+    "decided": "2026-12-15"
+  },
+  "timm/tf_efficientnetv2_s.in21k_ft_in1k": {
+    "action": "propose_family",
+    "family": "efficientnetv2",
+    "reason": "EfficientNetV2 is a distinct image-classification lineage, and the excerpt also describes its use for feature extraction and image embeddings. This is a representative model family rather than merely a size or packaging variant of an existing mapped family.",
+    "confidence": "high",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "internlm/Sage-Evolve-35B": {
+    "action": "assign",
+    "family": "open-llm",
+    "reason": "Sage-Evolve-35B is a notable open-weights general-purpose language model that generates text, so it belongs in the shared open-llm family. Its self-evolving post-training approach is a distinct model release, not merely a size or packaging variant of an existing listed model.",
+    "confidence": "medium",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "ResembleAI/chatterbox": {
+    "action": "propose_family",
+    "family": "chatterbox",
+    "reason": "Chatterbox is a distinct, widely used TTS lineage, and the excerpt describes its multilingual model as supporting voice cloning. It takes text to generate speech and uses audio to condition the cloned voice.",
+    "confidence": "high",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "fishaudio/drama-3": {
+    "action": "propose_family",
+    "family": "fish-audio-drama",
+    "reason": "Fish Audio Drama 3 is a distinct, long-form, multi-character speech-generation lineage with voice cloning and natural-language controls, materially different from the existing Fish Audio S2 family. The described model converts text into generated speech.",
+    "confidence": "high",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "baidu/Unlimited-OCR": {
+    "action": "propose_family",
+    "family": "unlimited-ocr",
+    "reason": "Unlimited-OCR is a distinct image-to-text lineage focused on long-horizon OCR and parsing, rather than a general-purpose open LLM or a mere size variant of an existing mapped family.",
+    "confidence": "medium",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "mistralai/Mistral-Multimodal-Embed-1B": {
+    "action": "propose_family",
+    "family": "mistral-multimodal-embed",
+    "reason": "Clipstral is a distinct open-weight multimodal embedding lineage that maps images, video, and multilingual text into a shared space. Its cross-modal retrieval and classification capabilities make it materially different from the existing embedding families.",
+    "confidence": "high",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "microsoft/wavlm-large": {
+    "action": "propose_family",
+    "family": "wavlm",
+    "reason": "WavLM is a self-supervised speech representation model intended to support a range of downstream speech tasks, including speaker-related tasks. It is a distinct lineage not represented among the existing families.",
+    "confidence": "high",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16": {
+    "action": "assign",
+    "family": "open-llm",
+    "reason": "Nemotron-3-Ultra is a notable open-weight general-purpose language model for reasoning, agents, and conversation. It belongs in the existing open-llm family; this text-generation model takes text and produces text.",
+    "confidence": "high",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "timm/efficientnetv2_rw_s.ra2_in1k": {
+    "action": "propose_family",
+    "family": "efficientnetv2",
+    "reason": "EfficientNetV2 is a distinct image-classification and feature-backbone lineage not represented among the existing families. This checkpoint is a timm training-recipe variation, but its stated classification and feature-extraction uses fit the family.",
+    "confidence": "medium",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "ai-sage/GigaAM-v4": {
+    "action": "assign",
+    "family": "gigaam",
+    "reason": "GigaAM-v4 is a new generation of the existing GigaAM speech-recognition family, with streaming and dual-head ASR capabilities. It maps audio input to transcript text.",
+    "confidence": "high",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "Alibaba-NLP/gte-large-en-v1.5": {
+    "action": "propose_family",
+    "family": "gte",
+    "reason": "GTE is a distinct text-embedding lineage for representing text, and the repo’s task and excerpt support that use. Its substantial adoption makes it useful as a family for learners to compare with other retrieval and similarity models.",
+    "confidence": "high",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "Retro-Diffusion/rd-flow-64": {
+    "action": "propose_family",
+    "family": "retro-diffusion",
+    "reason": "RD Flow 64 is a distinct text-to-image lineage focused on generating pixel art directly on a 64×64 grid, with palette generation and transparency. That specialized generation approach is materially different from the general image generators already represented by the diffusion family.",
+    "confidence": "medium",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "distilbert/distilbert-base-uncased-finetuned-sst-2-english": {
+    "action": "ignore",
+    "reason": "This is a narrow SST-2 sentiment fine-tune of DistilBERT, not a distinct generation; the DistilBERT family is already represented by the existing BERT-family entry.",
+    "confidence": "high",
+    "decided": "2026-12-15"
+  },
+  "ai-sage/GigaAM-Multilingual-v2": {
+    "action": "assign",
+    "family": "gigaam",
+    "reason": "GigaAM Multilingual v2 materially expands the existing GigaAM ASR family to 21 languages and supports streaming transcription. It takes audio and produces transcripts.",
+    "confidence": "high",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "Qdrant/bge-small-en-v1.5-onnx-Q": {
+    "action": "ignore",
+    "reason": "This is a quantized ONNX port of BAAI/bge-small-en-v1.5, a size/format variant of the existing BGE family rather than a new generation. The map already represents that family with other BGE models.",
+    "confidence": "high",
+    "decided": "2026-12-15"
+  },
+  "inclusionAI/Ming-3.0-tts-0.5B": {
+    "action": "propose_family",
+    "family": "ming-tts",
+    "reason": "Ming-3.0 TTS is a distinct speech-generation lineage offering multilingual synthesis, voice cloning, and detailed control over speaking style. Its audio input is used for reference-clip voice cloning, so it also belongs in the audio-to-audio cell.",
+    "confidence": "medium",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "thenlper/gte-small": {
+    "action": "propose_family",
+    "family": "gte",
+    "reason": "GTE is a distinct text-embedding lineage trained for retrieval and semantic similarity, rather than a size or packaging variant of an existing mapped family. The excerpt describes three model sizes, so the family entry can represent the lineage without creating separate chips for each size.",
+    "confidence": "high",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "microsoft/harrier-oss-v1-0.6b": {
+    "action": "propose_family",
+    "family": "harrier",
+    "reason": "Harrier is a distinct multilingual text-embedding model family from Microsoft, intended for retrieval, similarity, clustering, and related tasks. It is not merely a size variant of an existing mapped family.",
+    "confidence": "high",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "Systran/faster-whisper-base.en": {
+    "action": "ignore",
+    "reason": "This is a CTranslate2-format conversion of OpenAI Whisper base.en, not a new Whisper generation or capability. Whisper is already represented on the map, so this packaging variant does not need a separate entry.",
+    "confidence": "high",
+    "decided": "2026-12-15"
+  },
+  "zai-org/GLM-Image": {
+    "action": "assign",
+    "family": "diffusion",
+    "reason": "GLM-Image is a distinct image-generation model with text-to-image and image-to-image editing capabilities, so it adds a materially different member to the existing diffusion family. Its image input supports transformations such as editing and style transfer.",
+    "confidence": "high",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "deepseek-ai/DeepSeek-R1": {
+    "action": "assign",
+    "family": "open-llm",
+    "reason": "DeepSeek-R1 is a notable open-weights reasoning language model, so it belongs in the existing Open LLMs family. Its text-generation interface takes text and produces text; it is a distinct generation from the listed DeepSeek V4 models.",
+    "confidence": "high",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "lightonai/LateOn": {
+    "action": "propose_family",
+    "family": "lateon",
+    "reason": "LateOn is a distinct, notable multi-vector ColBERT retrieval lineage, rather than a size or packaging variant of the existing text embedding families. It maps text queries and documents to representations for retrieval.",
+    "confidence": "medium",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "deepseek-ai/DeepSeek-OCR": {
+    "action": "propose_family",
+    "family": "deepseek-ocr",
+    "reason": "DeepSeek-OCR is a distinct OCR model lineage that reads image content and produces text. It is not a general-purpose language model, so it does not belong in the open-llm family.",
+    "confidence": "high",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "Tongyi-MAI/Z-Image": {
+    "action": "propose_family",
+    "family": "z-image",
+    "reason": "Z-Image is presented as a distinct, full-capacity text-to-image foundation model lineage, not merely a size or packaging variant of an existing listed diffusion family. Its stated text-guided image generation fits the text-to-image cell.",
+    "confidence": "high",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "sentence-transformers/paraphrase-mpnet-base-v2": {
+    "action": "ignore",
+    "reason": "This is a sentence-transformers text embedding checkpoint, not a distinct lineage or generation. The Sentence Transformers family is already represented on the map, so this is another model variant within it.",
+    "confidence": "high",
+    "decided": "2026-12-15"
+  },
+  "alibaba-pai/MiniMax-H3-Fun-Controlnet-Union-2.0": {
+    "action": "ignore",
+    "reason": "This is a specialized ControlNet/inpainting checkpoint for the MiniMax H3 video model, rather than a distinct general model lineage. Its added control modes do not justify a separate family entry on the map.",
+    "confidence": "medium",
+    "decided": "2026-12-15"
+  },
+  "vikhyatk/moondream2": {
+    "action": "ignore",
+    "reason": "This is explicitly a previous-generation Moondream model, with Moondream 3 identified as the newer version. It does not meet the bar for adding an older general-purpose multimodal model to the open-llm map.",
+    "confidence": "medium",
+    "decided": "2026-12-15"
+  },
+  "PaddlePaddle/PP-DocLayoutV3": {
+    "action": "propose_family",
+    "family": "pp-doclayout",
+    "reason": "PP-DocLayoutV3 is a notable document-layout model that predicts multi-point bounding boxes for layout elements and reading order, including on curved or skewed documents. It is a distinct lineage not represented by the existing general-purpose detection or segmentation families.",
+    "confidence": "medium",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "timm/vit_small_patch14_dinov2.lvd142m": {
+    "action": "ignore",
+    "reason": "This is a smaller DINOv2 image-feature model, a size variant of the existing DINOv2 family rather than a new generation or capability.",
+    "confidence": "high",
+    "decided": "2026-12-15"
+  },
+  "convaiinnovations/laya-multilingual": {
+    "action": "assign",
+    "family": "laya",
+    "reason": "This is a multilingual member of the existing Laya family, and the excerpt describes added image, audio, and video inputs alongside typed answers with probabilities. Those are material capabilities beyond the text-only Laya entry.",
+    "confidence": "medium",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "Qwen/Qwen3-Coder-30B-A3B-Instruct": {
+    "action": "assign",
+    "family": "open-llm",
+    "reason": "Qwen3-Coder is a notable open-weights language model specialized for agentic coding and repository-scale code understanding, making it a materially distinct member of the open-llm family rather than merely a size variant.",
+    "confidence": "high",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "alibaba-pai/MiniMax-H3-Fun-Controlnet-Union": {
+    "action": "ignore",
+    "reason": "This is a legacy ControlNet conditioning checkpoint for the MiniMax-H3 video generator, not a distinct general-purpose model lineage; the excerpt explicitly points to a newer recommended version. It is a specialized add-on rather than a standalone entry for learners choosing model families.",
+    "confidence": "high",
+    "decided": "2026-12-15"
+  },
+  "openrouter:anthropic/claude-haiku-5.5": {
+    "action": "assign",
+    "family": "closed-llm",
+    "reason": "Top closed model by usage.",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "openrouter:google/gemini-4-neon": {
+    "action": "assign",
+    "family": "closed-llm",
+    "reason": "Top closed model by usage.",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "openrouter:openai/gpt-6.2-sol": {
+    "action": "assign",
+    "family": "closed-llm",
+    "reason": "Top closed model by usage.",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "openrouter:anthropic/claude-fable-5.2": {
+    "action": "assign",
+    "family": "closed-llm",
+    "reason": "Top closed model by usage.",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "openrouter:google/gemini-nano-banana-3": {
+    "action": "assign",
+    "family": "closed-image",
+    "reason": "Newest closed image model on OpenRouter.",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "openrouter:google/gemini-omni-1.2-flash": {
+    "action": "assign",
+    "family": "closed-video",
+    "reason": "Newest closed video model on OpenRouter.",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "openrouter:google/gemini-omni-1.1-flash": {
+    "action": "assign",
+    "family": "closed-video",
+    "reason": "Newest closed video model on OpenRouter.",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "openrouter:google/gemini-nano-banana-2.1": {
+    "action": "assign",
+    "family": "closed-image",
+    "reason": "Newest closed image model on OpenRouter.",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "openrouter:openai/gpt-5.4-image-2": {
+    "action": "assign",
+    "family": "closed-image",
+    "reason": "Newest closed image model on OpenRouter.",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "openrouter:google/lyria-3-pro-preview": {
+    "action": "assign",
+    "family": "closed-audio",
+    "reason": "Newest closed audio model on OpenRouter.",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "openrouter:google/lyria-3-clip-preview": {
+    "action": "assign",
+    "family": "closed-audio",
+    "reason": "Newest closed audio model on OpenRouter.",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "openrouter:openai/gpt-audio": {
+    "action": "assign",
+    "family": "closed-audio",
+    "reason": "Newest closed audio model on OpenRouter.",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "openrouter:openai/gpt-audio-mini": {
+    "action": "assign",
+    "family": "closed-audio",
+    "reason": "Newest closed audio model on OpenRouter.",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "openai:gpt-live-1.1": {
+    "action": "assign",
+    "family": "closed-audio",
+    "reason": "Matched the audio rule on OpenAI's model list.",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "openai:gpt-image-2.6-sunburst": {
+    "action": "assign",
+    "family": "closed-image",
+    "reason": "Matched the image rule on OpenAI's model list.",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "openai:gpt-image-2.6-flare": {
+    "action": "assign",
+    "family": "closed-image",
+    "reason": "Matched the image rule on OpenAI's model list.",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "openai:gpt-live-1": {
+    "action": "assign",
+    "family": "closed-audio",
+    "reason": "Matched the audio rule on OpenAI's model list.",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "openai:gpt-image-2.5-sunburst": {
+    "action": "assign",
+    "family": "closed-image",
+    "reason": "Matched the image rule on OpenAI's model list.",
+    "decided": "2026-12-15",
+    "status": "proposed"
+  },
+  "openai:gpt-live-transcribe": {
+    "action": "assign",
+    "family": "closed-audio",
+    "reason": "Matched the audio rule on OpenAI's model list.",
+    "decided": "2026-12-15",
+    "status": "proposed"
   }
 }

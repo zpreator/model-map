@@ -1,0 +1,6 @@
+{
+  "id": "closed-audio",
+  "name": "Closed audio models",
+  "summary": "Google and OpenAI built the listed hosted audio models. They generate music or speech, respond to audio, and transcribe it into text, supporting a range of audio tasks.",
+  "summary_source": "ai"
+}

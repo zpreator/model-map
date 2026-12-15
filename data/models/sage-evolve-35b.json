@@ -1,0 +1,38 @@
+{
+  "id": "sage-evolve-35b",
+  "name": "Sage-Evolve-35B",
+  "family": "open-llm",
+  "developer": "internlm",
+  "summary": "Sage-Evolve-35B, developed by internlm, is a 35-billion-parameter language model for generating text. It was created to improve model capabilities through an automated process that observes performance and guides further training.",
+  "summary_source": "ai",
+  "card_hash": "ead71987f22a",
+  "cells": [
+    {
+      "input": "text",
+      "output": "text"
+    }
+  ],
+  "hf_task": "text-generation",
+  "tiers": [
+    "datacenter"
+  ],
+  "license": "mit",
+  "open_weights": true,
+  "hf_repo": "internlm/Sage-Evolve-35B",
+  "links": [
+    {
+      "label": "internlm/Sage-Evolve-35B on Hugging Face",
+      "url": "https://huggingface.co/internlm/Sage-Evolve-35B"
+    }
+  ],
+  "feeds_into": [],
+  "verified": false,
+  "notes": "Auto-proposed by the weekly discovery job; unreviewed. Tier estimated from 71.9 GB of weight files (largest checkpoint if several).",
+  "source": "auto",
+  "metrics": {
+    "downloads_30d": 10629,
+    "likes": 49,
+    "created_at": "2026-12-03T10:10:04.000Z",
+    "fetched_at": "2026-12-15T06:21:59.932Z"
+  }
+}
