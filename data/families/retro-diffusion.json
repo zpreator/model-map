@@ -1,0 +1,6 @@
+{
+  "id": "retro-diffusion",
+  "name": "Retro Diffusion",
+  "summary": "Retro Diffusion built RD Flow 64, a text-to-image model that creates 64×64 pixel art directly on a pixel grid. It exists to produce deliberate pixel art with limited palettes and transparent sprites.",
+  "summary_source": "ai"
+}

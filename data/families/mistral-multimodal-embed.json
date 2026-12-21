@@ -1,0 +1,6 @@
+{
+  "id": "mistral-multimodal-embed",
+  "name": "Mistral Multimodal Embed",
+  "summary": "Mistral AI built Mistral Multimodal Embed, a model that maps images, videos, and multilingual text into a shared space for finding and matching related content. It supports search and classification across text and visual media.",
+  "summary_source": "ai"
+}

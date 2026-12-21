@@ -1,0 +1,42 @@
+{
+  "id": "nemochonk-nano-95b-a7b-preview",
+  "name": "NemoChonk-Nano-95B-A7B-Preview",
+  "family": "open-llm",
+  "developer": "mistralai",
+  "summary": "Built by Mistral and NVIDIA, Mistral 5 Nano Preview takes text and images as input and produces text. It is designed to provide language and vision capabilities for high-volume workloads on a small GPU footprint.",
+  "summary_source": "ai",
+  "card_hash": "550baaebf719",
+  "cells": [
+    {
+      "input": "text",
+      "output": "text"
+    },
+    {
+      "input": "image",
+      "output": "text"
+    }
+  ],
+  "hf_task": "image-text-to-text",
+  "tiers": [
+    "datacenter"
+  ],
+  "license": null,
+  "open_weights": true,
+  "hf_repo": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+  "links": [
+    {
+      "label": "mistralai/NemoChonk-Nano-95B-A7B-Preview on Hugging Face",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+    }
+  ],
+  "feeds_into": [],
+  "verified": false,
+  "notes": "Auto-proposed by the weekly discovery job; unreviewed. Tier estimated from 63.3 GB of weight files (largest checkpoint if several).",
+  "source": "auto",
+  "metrics": {
+    "downloads_30d": 24547,
+    "likes": 2146,
+    "created_at": "2026-12-16T13:29:19.000Z",
+    "fetched_at": "2026-12-21T18:44:48.059Z"
+  }
+}

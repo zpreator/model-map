@@ -1,0 +1,45 @@
+{
+  "id": "muse-ember-1-1",
+  "name": "Muse Ember 1.1",
+  "family": "closed-llm",
+  "developer": "Meta",
+  "summary": "Meta built Muse Ember 1.1, a language model for high-volume coding and agent tasks, including coding subtasks and document work.",
+  "summary_source": "ai",
+  "card_hash": "a0610c2f0a4c",
+  "cells": [
+    {
+      "input": "text",
+      "output": "text"
+    },
+    {
+      "input": "image",
+      "output": "text"
+    },
+    {
+      "input": "video",
+      "output": "text"
+    },
+    {
+      "input": "audio",
+      "output": "text"
+    }
+  ],
+  "hf_task": null,
+  "tiers": [
+    "api"
+  ],
+  "license": null,
+  "open_weights": false,
+  "hf_repo": null,
+  "links": [
+    {
+      "label": "OpenRouter model page",
+      "url": "https://openrouter.ai/meta/muse-ember-1.1"
+    }
+  ],
+  "feeds_into": [],
+  "verified": false,
+  "notes": "Auto-proposed by the weekly discovery job from OpenRouter's catalogue; unreviewed. Proprietary: license unknown, weights not public.",
+  "source": "auto",
+  "metrics": null
+}

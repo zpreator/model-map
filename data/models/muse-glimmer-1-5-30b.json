@@ -1,0 +1,46 @@
+{
+  "id": "muse-glimmer-1-5-30b",
+  "name": "Muse-Glimmer-1.5-30B",
+  "family": "open-llm",
+  "developer": "meta-models",
+  "summary": "Meta Superintelligence Labs built Muse-Glimmer-1.5-30B, a 30-billion-parameter model that handles text and image inputs for coding and agent workflows. It is designed to make complex tasks more efficient and practical to run locally.",
+  "summary_source": "ai",
+  "card_hash": "cd0e5f8c551c",
+  "cells": [
+    {
+      "input": "text",
+      "output": "text"
+    },
+    {
+      "input": "image",
+      "output": "text"
+    },
+    {
+      "input": "video",
+      "output": "text"
+    }
+  ],
+  "hf_task": "image-text-to-text",
+  "tiers": [
+    "datacenter"
+  ],
+  "license": "apache-2.0",
+  "open_weights": true,
+  "hf_repo": "meta-models/Muse-Glimmer-1.5-30B",
+  "links": [
+    {
+      "label": "meta-models/Muse-Glimmer-1.5-30B on Hugging Face",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+    }
+  ],
+  "feeds_into": [],
+  "verified": false,
+  "notes": "Auto-proposed by the weekly discovery job; unreviewed. Tier estimated from 59.6 GB of weight files (largest checkpoint if several).",
+  "source": "auto",
+  "metrics": {
+    "downloads_30d": 24309,
+    "likes": 1265,
+    "created_at": "2026-12-10T21:32:05.000Z",
+    "fetched_at": "2026-12-21T18:44:48.059Z"
+  }
+}

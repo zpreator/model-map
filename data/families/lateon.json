@@ -1,0 +1,6 @@
+{
+  "id": "lateon",
+  "name": "LateOn",
+  "summary": "LateOn was built by LightOn as a ColBERT retrieval model that finds relevant documents for a query. It was created to make retrieval models and their training data more open and reproducible.",
+  "summary_source": "ai"
+}

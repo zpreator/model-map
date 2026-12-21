@@ -1,0 +1,6 @@
+{
+  "id": "deepseek-ocr",
+  "name": "DeepSeek-OCR",
+  "summary": "DeepSeek-AI built DeepSeek-OCR, an image-to-text model for optical character recognition. It explores compressing visual text into context, though the text does not specify a particular problem it solves.",
+  "summary_source": "ai"
+}

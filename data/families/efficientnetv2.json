@@ -1,0 +1,6 @@
+{
+  "id": "efficientnetv2",
+  "name": "EfficientNetV2",
+  "summary": "EfficientNetV2 is an image-classification model originally trained by the paper authors and ported to PyTorch by Ross Wightman. It classifies images and can extract image features, using ImageNet training and fine-tuning.",
+  "summary_source": "ai"
+}
