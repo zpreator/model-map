@@ -1,0 +1,6 @@
+{
+  "id": "wavlm",
+  "name": "WavLM",
+  "summary": "Microsoft built WavLM to extract features from speech audio. It was created to support a range of speech-processing tasks by learning representations that capture both spoken content and speaker identity.",
+  "summary_source": "ai"
+}

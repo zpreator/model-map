@@ -1,0 +1,6 @@
+{
+  "id": "closed-image",
+  "name": "Closed image models",
+  "summary": "This family includes models built by Google and OpenAI that generate and edit images from text or image inputs. One is described as supporting workflows that combine reasoning and image creation.",
+  "summary_source": "ai"
+}

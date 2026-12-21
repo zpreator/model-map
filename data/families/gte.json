@@ -1,0 +1,6 @@
+{
+  "id": "gte",
+  "name": "GTE",
+  "summary": "Alibaba-NLP built GTE, a model for measuring how similar two sentences are. The supplied text does not specify what problem it was created to solve.",
+  "summary_source": "ai"
+}

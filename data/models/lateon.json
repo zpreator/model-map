@@ -1,0 +1,38 @@
+{
+  "id": "lateon",
+  "name": "LateOn",
+  "family": "lateon",
+  "developer": "lightonai",
+  "summary": "LightOn built LateOn, a 149-million-parameter model that retrieves relevant documents for a query by comparing multiple representations of their text. It was created to make retrieval models and their training data more open and reproducible.",
+  "summary_source": "ai",
+  "card_hash": "283aec57abc7",
+  "cells": [
+    {
+      "input": "text",
+      "output": "embedding"
+    }
+  ],
+  "hf_task": "sentence-similarity",
+  "tiers": [
+    "cpu_edge"
+  ],
+  "license": "apache-2.0",
+  "open_weights": true,
+  "hf_repo": "lightonai/LateOn",
+  "links": [
+    {
+      "label": "lightonai/LateOn on Hugging Face",
+      "url": "https://huggingface.co/lightonai/LateOn"
+    }
+  ],
+  "feeds_into": [],
+  "verified": false,
+  "notes": "Auto-proposed by the weekly discovery job; unreviewed. Tier estimated from 596 MB of weight files (largest checkpoint if several).",
+  "source": "auto",
+  "metrics": {
+    "downloads_30d": 19401,
+    "likes": 59,
+    "created_at": "2026-03-13T15:41:00.000Z",
+    "fetched_at": "2026-12-21T18:44:48.059Z"
+  }
+}

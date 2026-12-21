@@ -1,0 +1,6 @@
+{
+  "id": "yue2",
+  "name": "YuE2",
+  "summary": "Built by m-a-p, YuE2 is a feature-extraction model that encodes audio into acoustic latents and decodes them into 48 kHz stereo sound. It supports encoding and decoding audio, including music generation and listening.",
+  "summary_source": "ai"
+}
