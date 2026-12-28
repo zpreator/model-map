@@ -1,0 +1,6 @@
+{
+  "id": "pp-doclayout",
+  "name": "PP-DocLayout",
+  "summary": "Built by PaddlePaddle, PP-DocLayout detects document elements and predicts their locations, reading order, and page deformation. It exists to analyze document layouts, including pages that are skewed or photographed at an angle.",
+  "summary_source": "ai"
+}

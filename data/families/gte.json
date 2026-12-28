@@ -1,0 +1,6 @@
+{
+  "id": "gte",
+  "name": "GTE",
+  "summary": "Alibaba-NLP built GTE for sentence similarity. It creates text representations used to compare sentences; the supplied text does not specify what broader problem it was designed to solve.",
+  "summary_source": "ai"
+}

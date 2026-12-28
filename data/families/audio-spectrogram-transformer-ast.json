@@ -1,0 +1,6 @@
+{
+  "id": "audio-spectrogram-transformer-ast",
+  "name": "Audio Spectrogram Transformer (AST)",
+  "summary": "Developed by MIT, the Audio Spectrogram Transformer classifies audio into AudioSet categories by analyzing spectrograms, which are visual representations of sound. It provides a way to apply image-transformer methods to audio classification.",
+  "summary_source": "ai"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "efficientnetv2",
+  "name": "EfficientNetV2",
+  "summary": "EfficientNetV2, provided by timm, classifies images. It was developed as a smaller model designed for faster training.",
+  "summary_source": "ai"
+}

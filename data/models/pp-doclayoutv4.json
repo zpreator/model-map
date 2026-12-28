@@ -1,0 +1,37 @@
+{
+  "id": "pp-doclayoutv4",
+  "name": "PP-DocLayoutV4",
+  "family": "pp-doclayout",
+  "developer": "PaddlePaddle",
+  "summary": "PP-DocLayoutV4 was built by PaddlePaddle. It detects document elements and their locations, predicts reading order, and estimates page distortion so layouts on skewed or photographed pages can be rectified before recognition.",
+  "summary_source": "ai",
+  "card_hash": "f69e903006ad",
+  "cells": [
+    {
+      "input": "image",
+      "output": "boxes_masks"
+    }
+  ],
+  "hf_task": "object-detection",
+  "tiers": [],
+  "license": "apache-2.0",
+  "open_weights": true,
+  "hf_repo": "PaddlePaddle/PP-DocLayoutV4",
+  "links": [
+    {
+      "label": "PaddlePaddle/PP-DocLayoutV4 on Hugging Face",
+      "url": "https://huggingface.co/PaddlePaddle/PP-DocLayoutV4"
+    }
+  ],
+  "feeds_into": [],
+  "verified": false,
+  "notes": "Auto-proposed by the weekly discovery job; unreviewed. Tier unknown: no weight size available.",
+  "source": "auto",
+  "metrics": {
+    "downloads_30d": 11922,
+    "likes": 26,
+    "created_at": "2026-08-27T02:32:57.000Z",
+    "fetched_at": "2026-12-28T19:53:37.110Z"
+  },
+  "tier_note": "No weight files found at the top level of the repo."
+}

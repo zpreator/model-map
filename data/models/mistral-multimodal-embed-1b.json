@@ -1,0 +1,46 @@
+{
+  "id": "mistral-multimodal-embed-1b",
+  "name": "Mistral-Multimodal-Embed-1B",
+  "family": "mistral-multimodal-embed",
+  "developer": "mistralai",
+  "summary": "Built by mistralai, Mistral-Multimodal-Embed-1B is a 1.2B-parameter feature-extraction model that embeds images, videos, and multilingual text in a shared space. It supports searching and classifying visual content using text, images, or videos as queries.",
+  "summary_source": "ai",
+  "card_hash": "ed2a4176ceac",
+  "cells": [
+    {
+      "input": "image",
+      "output": "embedding"
+    },
+    {
+      "input": "text",
+      "output": "embedding"
+    },
+    {
+      "input": "video",
+      "output": "embedding"
+    }
+  ],
+  "hf_task": "feature-extraction",
+  "tiers": [
+    "cpu_edge"
+  ],
+  "license": "apache-2.0",
+  "open_weights": true,
+  "hf_repo": "mistralai/Mistral-Multimodal-Embed-1B",
+  "links": [
+    {
+      "label": "mistralai/Mistral-Multimodal-Embed-1B on Hugging Face",
+      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
+    }
+  ],
+  "feeds_into": [],
+  "verified": false,
+  "notes": "Auto-proposed by the weekly discovery job; unreviewed. Tier estimated from 2.5 GB of weight files (largest checkpoint if several).",
+  "source": "auto",
+  "metrics": {
+    "downloads_30d": 30211,
+    "likes": 922,
+    "created_at": "2026-11-18T10:39:58.000Z",
+    "fetched_at": "2026-12-28T19:53:37.110Z"
+  }
+}

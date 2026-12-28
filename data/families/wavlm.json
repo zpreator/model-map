@@ -1,0 +1,6 @@
+{
+  "id": "wavlm",
+  "name": "WavLM",
+  "summary": "WavLM was built by Microsoft. It extracts features from speech audio and was created to provide useful representations for a range of speech-processing tasks, including spoken-content and speaker-related tasks.",
+  "summary_source": "ai"
+}
