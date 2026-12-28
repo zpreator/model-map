@@ -1,0 +1,38 @@
+{
+  "id": "caramel-2",
+  "name": "caramel-2",
+  "family": "caramel",
+  "developer": "naklecha",
+  "summary": "Built by naklecha, Caramel-2 is a 1.1B-parameter model that turns text into speech. It exists to produce human-sounding audio, including natural-sounding laughter, hesitations, and stutters.",
+  "summary_source": "ai",
+  "card_hash": "9f88bd4095f3",
+  "cells": [
+    {
+      "input": "text",
+      "output": "audio"
+    }
+  ],
+  "hf_task": "text-to-speech",
+  "tiers": [
+    "cpu_edge"
+  ],
+  "license": "apache-2.0",
+  "open_weights": true,
+  "hf_repo": "naklecha/caramel-2",
+  "links": [
+    {
+      "label": "naklecha/caramel-2 on Hugging Face",
+      "url": "https://huggingface.co/naklecha/caramel-2"
+    }
+  ],
+  "feeds_into": [],
+  "verified": false,
+  "notes": "Auto-proposed by the weekly discovery job; unreviewed. Tier estimated from 2.4 GB of weight files (largest checkpoint if several).",
+  "source": "auto",
+  "metrics": {
+    "downloads_30d": 13213,
+    "likes": 619,
+    "created_at": "2026-12-16T01:37:18.000Z",
+    "fetched_at": "2026-12-28T19:53:37.110Z"
+  }
+}

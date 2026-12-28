@@ -1,0 +1,38 @@
+{
+  "id": "glm-5-4",
+  "name": "GLM-5.4",
+  "family": "open-llm",
+  "developer": "zai-org",
+  "summary": "Built by zai-org, GLM-5.4 is a 754-billion-parameter text-generation model. Its description says it uses code as a foundation for a wider range of tasks, but does not specify a particular problem it solves.",
+  "summary_source": "ai",
+  "card_hash": "5743f1fe6371",
+  "cells": [
+    {
+      "input": "text",
+      "output": "text"
+    }
+  ],
+  "hf_task": "text-generation",
+  "tiers": [
+    "datacenter"
+  ],
+  "license": null,
+  "open_weights": true,
+  "hf_repo": "zai-org/GLM-5.4",
+  "links": [
+    {
+      "label": "zai-org/GLM-5.4 on Hugging Face",
+      "url": "https://huggingface.co/zai-org/GLM-5.4"
+    }
+  ],
+  "feeds_into": [],
+  "verified": false,
+  "notes": "Auto-proposed by the weekly discovery job; unreviewed. Tier estimated from 780.2 GB of weight files (largest checkpoint if several).",
+  "source": "auto",
+  "metrics": {
+    "downloads_30d": 16497,
+    "likes": 1165,
+    "created_at": "2026-12-01T12:44:53.000Z",
+    "fetched_at": "2026-12-28T19:53:37.110Z"
+  }
+}

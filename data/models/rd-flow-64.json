@@ -1,0 +1,38 @@
+{
+  "id": "rd-flow-64",
+  "name": "rd-flow-64",
+  "family": "diffusion",
+  "developer": "Retro-Diffusion",
+  "summary": "Built by Retro-Diffusion, RD Flow 64 turns text prompts into 64 × 64 pixel art. It was created to generate deliberate, palette-limited pixel art directly on a small grid.",
+  "summary_source": "ai",
+  "card_hash": "f7609b057447",
+  "cells": [
+    {
+      "input": "text",
+      "output": "image"
+    }
+  ],
+  "hf_task": "text-to-image",
+  "tiers": [
+    "cpu_edge"
+  ],
+  "license": null,
+  "open_weights": true,
+  "hf_repo": "Retro-Diffusion/rd-flow-64",
+  "links": [
+    {
+      "label": "Retro-Diffusion/rd-flow-64 on Hugging Face",
+      "url": "https://huggingface.co/Retro-Diffusion/rd-flow-64"
+    }
+  ],
+  "feeds_into": [],
+  "verified": false,
+  "notes": "Auto-proposed by the weekly discovery job; unreviewed. Tier estimated from 542 MB of weight files (largest checkpoint if several).",
+  "source": "auto",
+  "metrics": {
+    "downloads_30d": 17545,
+    "likes": 86,
+    "created_at": "2026-11-24T17:01:07.000Z",
+    "fetched_at": "2026-12-28T19:53:37.110Z"
+  }
+}

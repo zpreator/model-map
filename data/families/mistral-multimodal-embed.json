@@ -1,0 +1,6 @@
+{
+  "id": "mistral-multimodal-embed",
+  "name": "Mistral Multimodal Embed",
+  "summary": "Built by mistralai, Mistral Multimodal Embed turns images, videos, and multilingual text into comparable embeddings for searching and classifying visual content. It supports finding visual matches across different media and organizing datasets, including removing duplicates or mismatched pairs.",
+  "summary_source": "ai"
+}

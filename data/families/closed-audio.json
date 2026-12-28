@@ -1,0 +1,6 @@
+{
+  "id": "closed-audio",
+  "name": "Closed audio models",
+  "summary": "Google and OpenAI built models in this family. They generate music and audio, and some listen and reply in speech for music creation and low-latency voice interactions.",
+  "summary_source": "ai"
+}

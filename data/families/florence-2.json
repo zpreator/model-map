@@ -1,0 +1,6 @@
+{
+  "id": "florence-2",
+  "name": "Florence-2",
+  "summary": "Built by Microsoft, Florence-2 uses text prompts to perform vision and image-language tasks such as captioning, object detection, and segmentation. It exists as a unified model for handling a wide range of vision tasks.",
+  "summary_source": "ai"
+}

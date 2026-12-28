@@ -1,0 +1,37 @@
+{
+  "id": "who",
+  "name": "who",
+  "family": "who",
+  "developer": "desert-ant-labs",
+  "summary": "Built by desert-ant-labs, Who labels who speaks when in audio and video, marking each speaker’s turns with timestamps. It is designed to identify and track speakers in recordings such as podcasts, interviews, calls, and meetings.",
+  "summary_source": "ai",
+  "card_hash": "6d4e888dc729",
+  "cells": [
+    {
+      "input": "audio",
+      "output": "label"
+    }
+  ],
+  "hf_task": "voice-activity-detection",
+  "tiers": [],
+  "license": null,
+  "open_weights": true,
+  "hf_repo": "desert-ant-labs/who",
+  "links": [
+    {
+      "label": "desert-ant-labs/who on Hugging Face",
+      "url": "https://huggingface.co/desert-ant-labs/who"
+    }
+  ],
+  "feeds_into": [],
+  "verified": false,
+  "notes": "Auto-proposed by the weekly discovery job; unreviewed. Tier unknown: no weight size available.",
+  "source": "auto",
+  "metrics": {
+    "downloads_30d": 13380,
+    "likes": 32,
+    "created_at": "2026-07-03T11:56:20.000Z",
+    "fetched_at": "2026-12-28T19:53:37.110Z"
+  },
+  "tier_note": "No weight files found at the top level of the repo."
+}

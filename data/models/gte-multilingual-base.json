@@ -1,0 +1,38 @@
+{
+  "id": "gte-multilingual-base",
+  "name": "gte-multilingual-base",
+  "family": "gte",
+  "developer": "Alibaba-NLP",
+  "summary": "Built by Alibaba-NLP, gte-multilingual-base creates text embeddings for sentence similarity. It is intended to represent text across multiple languages and support tasks such as multilingual and cross-lingual retrieval.",
+  "summary_source": "ai",
+  "card_hash": "41d2b727045b",
+  "cells": [
+    {
+      "input": "text",
+      "output": "embedding"
+    }
+  ],
+  "hf_task": "sentence-similarity",
+  "tiers": [
+    "cpu_edge"
+  ],
+  "license": "apache-2.0",
+  "open_weights": true,
+  "hf_repo": "Alibaba-NLP/gte-multilingual-base",
+  "links": [
+    {
+      "label": "Alibaba-NLP/gte-multilingual-base on Hugging Face",
+      "url": "https://huggingface.co/Alibaba-NLP/gte-multilingual-base"
+    }
+  ],
+  "feeds_into": [],
+  "verified": false,
+  "notes": "Auto-proposed by the weekly discovery job; unreviewed. Tier estimated from 611 MB of weight files (largest checkpoint if several).",
+  "source": "auto",
+  "metrics": {
+    "downloads_30d": 17010503,
+    "likes": 397,
+    "created_at": "2024-07-20T08:37:28.000Z",
+    "fetched_at": "2026-12-28T19:53:37.110Z"
+  }
+}
